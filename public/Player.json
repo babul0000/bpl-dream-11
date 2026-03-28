@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "role": "All-Rounder",
+    "battingStyle": "Left-Hand-Bat",
+    "bowlingStyle": "Slow Left-Arm Orthodox",
+    "price": 250,
+    "image": "https://i.ibb.co.com/r2PVWqfj/Shakib-Al-Hasan-1-1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Virat Kohli",
+    "country": "India",
+    "role": "Batsman",
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Right-Arm Medium",
+    "price": 200,
+    "image": "https://i.ibb.co.com/spJJ0tQn/kohili.webp"
+  },
+  {
+    "id": 3,
+    "name": "Mashrafe Mortaza",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Right-Arm Fast-Medium",
+    "price": 200000,
+    "image": "https://i.ibb.co.com/Qvt71YVL/images.webp"
+  },
+  {
+    "id": 4,
+    "name": "AB de Villiers",
+    "country": "South Africa",
+    "role": "Batsman",
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Right-Arm Medium",
+    "price": 200,
+    "image": "https://i.ibb.co.com/HppkWyD8/images-1.webp"
+  },
+  {
+    "id": 5,
+    "name": "Mushfiqur Rahim",
+    "country": "Bangladesh",
+    "role": "Wicketkeeper-Batsman",
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "None",
+    "price": 170000,
+    "image": "https://i.ibb.co.com/cXpQNGyz/image-206579-1724930014.webp"
+  },
+  {
+    "id": 6,
+    "name": "Glenn Maxwell",
+    "country": "Australia",
+    "role": "All-Rounder",
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Off-Break",
+    "price": 1900000,
+    "image": "https://i.ibb.co.com/7N6Y4TvS/images-2.webp"
+  },
+  {
+    "id": 7,
+    "name": "Tamim Iqbal",
+    "country": "Bangladesh",
+    "role": "Batsman",
+    "battingStyle": "Left-Hand-Bat",
+    "bowlingStyle": "None",
+    "price": 1800000,
+    "image": "https://i.ibb.co.com/GmY05JP/image-51989-1648055966.webp"
+  },
+  {
+    "id": 8,
+    "name": "Babar Azam",
+    "country": "Pakistan",
+    "role": "Batsman",
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Off-Break",
+    "price": 2100000,
+    "image": "https://i.ibb.co.com/cSyPVxLD/images-3.webp"
+  },
+  {
+    "id": 9,
+    "name": "Mahmudullah Riyad",
+    "country": "Bangladesh",
+    "role": "All-Rounder",
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Off-Break",
+    "price": 1600000,
+    "image": "https://i.ibb.co.com/Z1gZFqym/images-4.webp"
+  },
+  {
+    "id": 10,
+    "name": "Kane Williamson",
+    "country": "New Zealand",
+    "role": "Batsman",
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Off-Break",
+    "price": 2000000,
+    "image": "https://i.ibb.co.com/hxgG5KQG/Kane-Williamson-Thumb-injury.webp"
+  },
+  {
+    "id": 11,
+    "name": "Shahid Afridi",
+    "country": "Pakistan",
+    "role": "All-Rounder",
+    "battingStyle": "Right-Hand-Bat",
+    "bowlingStyle": "Leg-Break Googly",
+    "price": 1500000,
+    "image": "https://i.ibb.co.com/b5wsS9XJ/shahid-afridi-af9a7cae-656d-11e8-a998-12ee0acfa260.avif"
+  },
+  {
+    "id": 12,
+    "name": "Chris Gayle",
+    "country": "West Indies",
+    "role": "Batsman",
+    "battingStyle": "Left-Hand-Bat",
+    "bowlingStyle": "Off-Break",
+    "price": 1400000,
+    "image": "https://i.ibb.co.com/nM51nsyp/images-5.webp"
+  }
+]
